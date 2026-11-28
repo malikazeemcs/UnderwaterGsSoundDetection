@@ -1,0 +1,46 @@
+{
+    "architecture": "PretrainedSealResNet18",
+    "backbone": "resnet18",
+    "num_classes": 2,
+    "class_names": [
+        "Non-Grey Seal",
+        "Grey Seal"
+    ],
+    "class_mapping": {
+        "Non-Grey Seal": 0,
+        "Grey Seal": 1
+    },
+    "dropout": 0.35,
+    "input_channels": 3,
+    "input_shape": [
+        3,
+        128,
+        68
+    ],
+    "decision_threshold": 0.44999999999999996,
+    "best_validation_score": 0.9553984153380835,
+    "epochs_completed": 25,
+    "batch_size": 32,
+    "learning_rate": 0.0006,
+    "weight_decay": 0.002,
+    "label_smoothing": 0.03,
+    "window_seconds": 1.0,
+    "target_sample_rate": 2400,
+    "created_utc": "2026-11-07T20:39:51.811759+00:00",
+    "pytorch_version": "2.14.1+cu130",
+    "torchvision_version": "0.29.1+cu130",
+    "freq_min_hz": 10.0,
+    "freq_max_hz": 610.0,
+    "decimate_factor": 40,
+    "gs1_shifts": [
+        -0.1,
+        -0.075,
+        -0.05,
+        -0.025,
+        0.0,
+        0.025,
+        0.05,
+        0.075,
+        0.1
+    ]
+}
