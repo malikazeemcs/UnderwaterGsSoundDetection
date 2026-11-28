@@ -1,0 +1,12 @@
+streamlit==1.58.0
+torch==2.14.1+cpu
+torchvision==0.29.1+cpu
+soundfile==0.13.1
+librosa==0.11.0
+scipy==1.15.3
+numpy==2.2.6
+pandas==2.3.3
+scikit-learn==1.6.1
+umap-learn==0.5.12
+plotly==6.7.0
+matplotlib==3.10.9
